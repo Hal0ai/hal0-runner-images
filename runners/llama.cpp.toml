@@ -39,6 +39,6 @@ repo = "https://github.com/ggml-org/llama.cpp.git"
 #: hal0 passes is still present. The grammar patch applies unchanged to b12816
 #: and MAX_REPETITION_THRESHOLD is still 2000 upstream, so drop_when is not
 #: met.
-version = "b12816"
-ref = "7b74cb92d67384373e87512f4ffd2dbef756b944"
-ref_description = "release b12816: graph : read recurrent states in place instead of copying (#28841) (#30139)"
+version = "b12867"
+ref = "0f72a8695adfe759481a4e2f46b440e71fd255f2"
+ref_description = "release b12867: jinja : fix negative string indexing (#33370)"
