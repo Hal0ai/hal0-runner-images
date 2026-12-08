@@ -39,6 +39,6 @@ repo = "https://github.com/ggml-org/llama.cpp.git"
 #: hal0 passes is still present. The grammar patch applies unchanged to b12816
 #: and MAX_REPETITION_THRESHOLD is still 2000 upstream, so drop_when is not
 #: met.
-version = "b12816"
-ref = "7b74cb92d67384373e87512f4ffd2dbef756b944"
-ref_description = "release b12816: graph : read recurrent states in place instead of copying (#28841) (#30139)"
+version = "b13056"
+ref = "d7e1e799b8d5c0c510b6656e079df62fe4f889ac"
+ref_description = "release b13056: CUDA: use row strides in the CUB cumsum path, reject non-contiguous rows (#33576)"
