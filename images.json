@@ -170,7 +170,10 @@
       "image": "ghcr.io/ggml-org/llama.cpp",
       "tag": "server-cuda-b12808",
       "digest": "sha256:c94503b4e7839fcacebc7fd04b7cef66376dc15a38e50e221e73871241a12982",
-      "candidate": null,
+      "candidate": {
+        "tag": "server-cuda-b13258",
+        "digest": "sha256:9fc5d9d600536164b454a6594d0444b5264c7fadf97950df5023e78455419f01"
+      },
       "gate_report": null,
       "lanes_gated": [],
       "backends": [
