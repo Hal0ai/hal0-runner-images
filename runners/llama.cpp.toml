@@ -39,6 +39,6 @@ repo = "https://github.com/ggml-org/llama.cpp.git"
 #: hal0 passes is still present. The grammar patch applies unchanged to b12816
 #: and MAX_REPETITION_THRESHOLD is still 2000 upstream, so drop_when is not
 #: met.
-version = "b12816"
-ref = "7b74cb92d67384373e87512f4ffd2dbef756b944"
-ref_description = "release b12816: graph : read recurrent states in place instead of copying (#28841) (#30139)"
+version = "b13572"
+ref = "38551e82b479a0275da98c5593b78124f5cd8593"
+ref_description = "release b13572: vocab : fix AFMOE, SUPERBPE, TINY_AYA and LAGUNA pre-tokenization (Laguna based on #30996 by @tkran2) (#35303)"
